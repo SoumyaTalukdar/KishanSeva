@@ -1,0 +1,191 @@
+/* Font */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Navbar Styles */
+.custom-navbar {
+    background: linear-gradient(135deg, #059669, #0d9488);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+header.custom-navbar img.logo-large {
+    width: 80px !important;
+    height: 80px !important;
+    object-fit: contain;
+}
+
+.custom-navbar.navbar-logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.custom-navbar .navbar-brand {
+    color: white;
+    font-weight: 700;
+}
+
+.custom-navbar .navbar-brand svg {
+    color: #a7f3d0; /* Light green for icon */
+}
+
+.custom-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.custom-navbar .nav-link:hover {
+    color: white;
+    border-bottom-color: #a7f3d0;
+}
+
+.custom-navbar .nav-link.active {
+    color: #a7f3d0;
+    border-bottom-color: #a7f3d0;
+    font-weight: 600;
+}
+
+.custom-navbar .dropdown-select {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgb(0, 0, 0);
+    backdrop-filter: blur(5px);
+}
+
+.custom-navbar .dropdown-select:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: #a7f3d0;
+    outline: none;
+}
+
+.custom-navbar .user-button {
+    color: rgb(156, 207, 223);
+    transition: all 0.3s ease;
+}
+
+.custom-navbar .user-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+/* Alternative solid color navbar */
+.navbar-solid {
+    background-color: #2e6338; /* Dark gray */
+}
+
+/* Alternative gradient navbar */
+.navbar-gradient {
+    background: linear-gradient(to right, #4f46e5, #7c3aed, #ec4899);
+}
+
+/* Glassmorphism effect */
+.navbar-glass {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Card */
+.card {
+  background: #eaefea;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Dropdown style */
+.lang-select {
+  appearance: none;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  padding: 0.5rem 2rem 0.5rem 0.75rem;
+  border-radius: 9999px;
+  outline: none;
+}
+.dropdown-icon {
+  pointer-events: none;
+  position: absolute;
+  inset-y: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding-right: 0.5rem;
+  color: #374151;
+}
+
+/* Farm Select */
+.farm-select {
+  width: 100%;
+  padding: 0.5rem 2.5rem 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: #fff;
+  font-size: 0.875rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Chart Placeholder */
+.chart-placeholder {
+  width: 100%;
+  height: 16rem;
+  background: #f1f5f9;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Forecast Grid */
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+.day-card {
+  padding: 0.5rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+}
+.day-card i {
+  margin: 0.25rem auto;
+  width: 2rem;
+  height: 2rem;
+}
+.icon-yellow { color: #facc15; }
+.icon-orange { color: #fb923c; }
+.icon-blue { color: #60a5fa; }
+.icon-gray { color: #6b7280; }
+.icon-graylight { color: #9ca3af; }
+
+/* Progress Bar */
+.progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.625rem;
+}
+.progress-bar div {
+  background: #16a34a;
+  height: 100%;
+  border-radius: 9999px;
+}
+.progress-bar.amber div {
+  background: #f59e0b;
+}
+
+/* Recommendations */
+.mark-applied {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #15803d;
+  margin-top: 0.25rem;
+  cursor: pointer;
+}
+.mark-applied:hover {
+  text-decoration: underline;
+}

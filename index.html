@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KishanSeva - Dashboard</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.292.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-inter">
+
+  <!-- Main Container -->
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="custom-navbar w-full sticky top-0 z-10">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <!-- Logo and Title -->
+            <div class="flex items-center space-x-3">
+    <img src="logo.png" alt="KishanSeva logo" class="logo-large">
+    <h1 class="text-3xl font-bold text-gray-800">KishanSeva</h1>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="hidden md:flex items-center space-x-6">
+    <a href="#" class="nav-link active" data-translate="dashboard">Dashboard</a>
+    <a href="#" class="nav-link" data-translate="cropLibrary">Crop Library</a>
+    <a href="#" class="nav-link" data-translate="recommendations">Recommendations</a>
+    <a href="#" class="nav-link" data-translate="settings">Settings</a>
+</nav>
+
+            <!-- Right side icons and selectors -->
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <select class="dropdown-select appearance-none py-2 pl-3 pr-8 rounded-full leading-tight">
+                        <option>English</option>
+                        <option>বাংলা</option>
+                        <option>हिन्दी</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-white">
+                        <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                            <path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/>
+                        </svg>
+                    </div>
+                </div>
+                <button class="user-button p-2 rounded-full">
+                    <i data-lucide="user-circle-2"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+    <!-- Main Content -->
+    <main class="flex-1 p-4 sm:p-6 lg:p-8">
+      <div class="container mx-auto">
+        
+        <!-- Welcome Section -->
+        <div class="mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center">
+  <div>
+    <h2 class="text-2xl font-bold" data-translate="welcome">Welcome, Farmer Ankit!</h2>
+    <p class="text-gray-500" data-translate="farmOverview">Here's your farm overview for today.</p>
+  </div>
+  <div class="mt-4 sm:mt-0">
+    <label for="farm-select" class="sr-only">Select Farm</label>
+    <select id="farm-select" class="farm-select">
+      <option selected data-translate="maizeField1">Maize Field 1</option>
+      <option data-translate="wheatPlot2">Wheat Plot 2</option>
+      <option data-translate="vegetablePatch">Vegetable Patch</option>
+    </select>
+  </div>
+</div>
+        <!-- KPIs -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+  <div class="card">
+    <div class="flex items-center justify-between">
+      <h3 class="font-semibold text-gray-600" data-translate="predictedYield">Predicted Yield</h3>
+      <i data-lucide="bar-chart-3" class="text-green-500"></i>
+    </div>
+    <p class="text-4xl font-bold mt-2">1.2 <span class="text-xl font-medium text-gray-500">tons/acre</span></p>
+    <p class="text-sm text-green-600 font-semibold flex items-center mt-1">
+      <i data-lucide="trending-up" class="h-4 w-4 mr-1"></i> <span data-translate="fromAverage">+12% from average</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="flex items-center justify-between">
+      <h3 class="font-semibold text-gray-600" data-translate="cropHealthScore">Crop Health Score</h3>
+      <i data-lucide="heart-pulse" class="text-blue-500"></i>
+    </div>
+    <p class="text-4xl font-bold mt-2">85/100</p>
+    <p class="text-sm text-blue-600 font-semibold flex items-center mt-1">
+      <i data-lucide="shield-check" class="h-4 w-4 mr-1"></i> <span data-translate="optimal">Optimal</span>
+    </p>
+  </div>
+
+  <div class="card bg-amber-100 border border-amber-300">
+    <div class="flex items-center justify-between">
+      <h3 class="font-semibold text-amber-800" data-translate="nextAction">Next Action</h3>
+      <i data-lucide="alert-triangle" class="text-amber-600"></i>
+    </div>
+    <p class="text-2xl font-bold text-amber-900 mt-2" data-translate="irrigateField">Irrigate Field 3</p>
+    <p class="text-sm text-amber-700 font-medium flex items-center mt-1">
+      <i data-lucide="clock" class="h-4 w-4 mr-1"></i> <span data-translate="within24Hours">Within 24 hours</span>
+    </p>
+  </div>
+
+  <div class="card bg-sky-100 border border-sky-300">
+    <div class="flex items-center justify-between">
+      <h3 class="font-semibold text-sky-800" data-translate="weatherAlert">Weather Alert</h3>
+      <i data-lucide="cloud-sun" class="text-sky-600"></i>
+    </div>
+    <p class="text-2xl font-bold text-sky-900 mt-2" data-translate="sunny">Sunny, 28°C</p>
+    <p class="text-sm text-sky-700 font-medium flex items-center mt-1">
+      <i data-lucide="wind" class="h-4 w-4 mr-1"></i> <span data-translate="noRain">5 km/h, No rain expected</span>
+    </p>
+  </div>
+</div>
+
+        <!-- Dashboard Main Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Left -->
+          <div class="lg:col-span-2 space-y-6">
+            <div class="card">
+              <h3 class="text-lg font-semibold mb-4" data-translate="yieldPredictionTrend">Yield Prediction Trend</h3>
+              <div class="chart-placeholder">
+                <img src="https://placehold.co/600x250/e2e8f0/4a5568?text=Yield+Trend+Chart" alt="Yield prediction chart">
+              </div>
+            </div>
+            <div class="card">
+              <h3 class="text-lg font-semibold mb-4">7-Day Weather Forecast</h3>
+              <div class="forecast-grid">
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="today">Today</p>
+                  <i data-lucide="sun" class="icon-yellow"></i>
+                  <p class="font-bold">28°C</p>
+                  <p class="text-xs text-gray-500">0% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="tue">Tue</p>
+                  <i data-lucide="cloud-sun" class="icon-orange"></i>
+                  <p class="font-bold">29°C</p>
+                  <p class="text-xs text-gray-500">10% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="wed">Wed</p>
+                  <i data-lucide="cloud-drizzle" class="icon-blue"></i>
+                  <p class="font-bold">27°C</p>
+                  <p class="text-xs text-gray-500">60% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="thu">Thu</p>
+                  <i data-lucide="cloud-lightning" class="icon-gray"></i>
+                  <p class="font-bold">26°C</p>
+                  <p class="text-xs text-gray-500">80% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="fri">Fri</p>
+                  <i data-lucide="cloudy" class="icon-graylight"></i>
+                  <p class="font-bold">28°C</p>
+                  <p class="text-xs text-gray-500">20% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="sat">Sat</p>
+                  <i data-lucide="sun" class="icon-yellow"></i>
+                  <p class="font-bold">30°C</p>
+                  <p class="text-xs text-gray-500">0% Rain</p>
+                </div>
+                <div class="day-card">
+                  <p class="font-semibold" data-translate="sun">Sun</p>
+                  <i data-lucide="sun" class="icon-yellow"></i>
+                  <p class="font-bold">31°C</p>
+                  <p class="text-xs text-gray-500">0% Rain</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div class="lg:col-span-1 space-y-6">
+            <div class="card">
+              <h3 class="text-lg font-semibold mb-4" data-translate="soilHealthSummary">Soil Health Summary</h3>
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-sm font-medium text-gray-700" data-translate="nitrogen">Nitrogen (N)</span>
+                    <span class="text-sm font-medium text-green-700" data-translate="optimal">75% (Optimal)</span>
+                  </div>
+                  <div class="progress-bar"><div style="width: 75%"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-sm font-medium text-gray-700" data-translate="phosphorus">Phosphorus (P)</span>
+                    <span class="text-sm font-medium text-green-700" data-translate="optimal">80% (Optimal)</span>
+                  </div>
+                  <div class="progress-bar"><div style="width: 80%"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-sm font-medium text-gray-700" data-translate="potassium">Potassium (K)</span>
+                    <span class="text-sm font-medium text-amber-700" data-translate="moderate">55% (Moderate)</span>
+                  </div>
+                  <div class="progress-bar amber"><div style="width: 55%"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-sm font-medium text-gray-700" data-translate="phLevel">pH Level</span>
+                    <span class="text-sm font-medium text-green-700" data-translate="optimal">6.5 (Optimal)</span>
+                  </div>
+                  <div class="progress-bar"><div style="width: 65%"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-red-50 border border-red-200">
+  <h3 class="text-lg font-semibold text-red-800 mb-4" data-translate="urgentRecommendations">Urgent Recommendations</h3>
+  <ul class="space-y-4">
+    <li class="flex items-start space-x-3 recommendation-item">
+      <div class="bg-blue-100 p-2 rounded-full">
+        <i data-lucide="droplets" class="h-5 w-5 text-blue-600"></i>
+      </div>
+      <div>
+        <p class="font-semibold text-gray-800" data-translate="adjustIrrigation">Adjust irrigation for Maize Field 1.</p>
+        <p class="text-sm text-gray-600" data-translate="soilMoistureLow">Reason: Soil moisture low.</p>
+        <button class="mark-applied" data-translate="markAsApplied">Mark as Applied</button>
+      </div>
+    </li>
+    <li class="flex items-start space-x-3 recommendation-item">
+      <div class="bg-orange-100 p-2 rounded-full">
+        <i data-lucide="bug" class="h-5 w-5 text-orange-600"></i>
+      </div>
+      <div>
+        <p class="font-semibold text-gray-800" data-translate="checkPests">Check for pests in Wheat Plot 2.</p>
+        <p class="text-sm text-gray-600" data-translate="earlyBlight">Reason: Early blight detected.</p>
+        <button class="mark-applied" data-translate="markAsApplied">Mark as Applied</button>
+      </div>
+    </li>
+  </ul>
+</div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
